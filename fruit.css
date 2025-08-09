@@ -1,0 +1,499 @@
+.first-part{
+  background-color: #eee;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.header{
+    display: flex;
+    justify-content: space-between;  
+    height: 120px;
+    padding: 0 70px;
+    align-items: center;
+
+}
+img{
+    width: 50px;
+}
+
+ .left-side {
+        display: flex; 
+align-items: center;
+ }
+ .left-side p{
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+    text-transform: uppercase;
+   
+ }
+ .left-side img {
+        width: 50px;
+        height: 50px;
+        margin-left: 100px;
+        padding: 1px;
+  }
+  .nav ul{
+    display: flex;
+    gap: 35px;
+    list-style: none; 
+    align-items: center;
+    
+  }
+  .nav ul a{
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    text-transform: capitalize;
+    cursor: pointer;
+
+  }
+  .nav ul img{
+    width: 25px;
+    margin-top: 10px;
+  }
+.mid{
+ display: flex;
+ width: 1500px;
+ margin: 40px auto ;
+ flex-direction: column;
+
+}
+.mid h3 {
+margin-left: 60px;
+font-size: 49px;
+padding: 0;
+margin-top: 0;
+margin-bottom: 0;
+
+
+}
+.mid p{
+  margin-left:50px;
+  width: 700px;
+  font-size: 18px;
+
+}
+.mid-content{
+display: flex;
+justify-content: flex-end; 
+align-items: center;
+
+
+} 
+.mid-content p{
+  margin-bottom: 40px;
+ margin-right: 350px;
+ line-height: 35px;
+}
+.mid-content img{
+width: 450px;
+
+}
+.ptns{
+  display: flex;
+  width: 500px;
+margin-left: 70px;
+  
+
+}
+.bt2:hover
+,.bt1:hover,
+.bt3:hover,
+.btn4:hover{
+background-color: #eee;
+color: #333;
+}
+.bt1,.btn4{
+  padding:10px 20px;
+  margin-left: 100px;
+  height: 45px;
+  text-align: center;
+  width: 150px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  background-color: orangered;
+}
+.bt2,.bt3,.bt5 {
+  cursor: pointer;
+    padding:10px 20px;
+    margin-left: 40px;
+    height: 45px;
+    text-align: center;
+    width: 150px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+  text-transform: uppercase;
+}
+.header2 h2
+{
+  text-align: center;  
+  font-size: 30px;
+  text-transform: capitalize;
+  margin: 0 ;
+}
+.header2 p{
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 60px;
+}
+.fruits2{
+  display: flex;
+  justify-content: center;
+   width: 70%;
+   gap: 30px;
+  margin-left: 250px;
+}
+.orange,.gauva,.graps{
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border: solid 2px lightgray;
+}
+.orange span,
+.gauva span,
+.graps span{
+color: orangered;
+padding-top: 20px;
+text-transform: capitalize; 
+font-size:22px ;
+}
+.orange img,
+.gauva img,
+.graps img
+{
+  
+  padding-top: 15px;
+  }
+.orange p,
+.gauva p,
+.graps p {
+  color: #333;
+  font-size: 16px;
+  line-height: 25px;
+}
+.ptn-part2{
+  display: flex;
+  justify-self: center;
+padding-top: 40px;
+}
+.fruits2 div:hover{
+  border-top: 3px solid orangered;
+}
+
+.orange2{
+  display: flex;
+  flex-direction: row;
+}
+.orange2 h3 {
+  font-size: 25px;
+  text-transform: capitalize;
+  margin-left: 40px;
+  color: #333;
+}
+.orange2 p{
+  font-size: 20px;
+  line-height: 23px;
+  margin-bottom: 40px
+  ;
+  color: #333;
+}
+.row-fruits{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.row-fruits p{
+  width: 60%;
+}
+.row-fruits img{
+margin-right: 200px;
+width: 200px;
+height: 150px;
+}
+.Tasty{
+  background-image: url(images/tasty.png);
+  background-size: cover;
+  height: 670px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.Tasty h1{
+  text-align: center;
+  font-size: 100px;
+  letter-spacing: 6px;
+ margin: 0;
+ padding: 0;
+ color: white;
+ position: relative;
+}
+.Tasty img{
+  width: 100%;
+}
+.test{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 70%;
+  margin-left: 120px;
+}
+.test h3{
+  display: block;
+  font-size: 30px;
+  margin: 0;
+  margin-left: 150px;
+}
+.test p{
+  font-size: 20px;
+  margin-left: 150px;
+
+}
+.test img{
+  width: 300px;
+  height: 250px;
+  margin-left: 150px;
+  }
+.client-name{
+  font-size: 50px;
+  margin-left: 150px;
+}
+.contact-3{
+  font-size: 30px;
+  margin-left: 30px;
+  display: flex;
+}
+.inputs{
+  width: 100%;
+    display: flex;
+  flex-direction: column;
+  margin-top: 0;
+  justify-content: space-between;
+  
+} 
+.inputs input{
+  padding: 10px;
+  outline: none;
+  width: 60%;
+  border: none;
+  border-bottom: 3px solid #333;
+}
+.inputs .message{
+  padding-top: 50px;
+}
+.lemon-photo{
+display: flex;
+justify-content: flex-end;
+
+}
+.lemon-photo img{
+  width: 230px;
+}
+.footer{
+  display: flex;
+  margin-left: 120px;
+gap: 200px;
+width: 90%;
+flex-wrap: wrap;
+
+}
+.footer span{
+  font-size: 35px;
+  padding: 15px;
+  padding-bottom: 10px;
+  height: 100px;
+ 
+}
+
+.footer ul li {
+  list-style: none;
+  padding: 6px;
+  font-size: 17px;
+  color: #333;
+  margin-left: 20px;
+}
+
+.footer img{
+  width: 50px;
+  height: 30px;
+  padding-left: 13px;
+}
+.footer .twits{
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+align-items: center;  
+
+}
+.twits span{
+  margin: 0;
+  padding: 0;
+  height: 45px;
+}
+.Sub{
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+
+}
+.Sub span {
+padding: 0;
+margin: 0;
+}
+.Sub input{
+  padding: 5px 10px;
+width: 100%;
+}
+.Sub .bt5{
+ margin-top: 10px;
+ background-color: orangered;
+}
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .left-side {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .left-side img {
+    margin-left: 0;
+  }
+
+  .mid {
+    width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+  }
+
+  .mid h3,
+  .mid p {
+    margin-left: 0;
+    text-align: center;
+    width: 100%;
+  }
+
+  .mid-content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .mid-content p {
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  .mid-content img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .ptns {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    margin-left: 0;
+  }
+
+  .bt1, .bt2, .bt3, .btn4, .bt5 {
+    margin: 10px 0;
+    width: 80%;
+  }
+
+  .fruits2 {
+    flex-direction: column;
+    margin-left: 0;
+    align-items: center;
+    width: 100%;
+  }
+
+  .row-fruits {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .row-fruits img {
+    margin: 20px 0;
+  }
+
+  .Tasty h1 {
+    font-size: 50px;
+    padding: 10px;
+  }
+
+  .test {
+    width: 100%;
+    margin-left: 0;
+    padding: 10px;
+  }
+
+  .test h3,
+  .test p,
+  .test img,
+  .client-name {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .test img {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .contact-3 {
+    flex-direction: column;
+    margin-left: 0;
+    gap: 20px;
+  }
+
+  .inputs input {
+    width: 100%;
+  }
+
+  .lemon-photo {
+    justify-content: center;
+  }
+
+  .footer {
+    flex-direction: column;
+    margin-left: 0;
+    gap: 40px;
+    align-items: center;
+  }
+
+  .footer ul li {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .footer .twits {
+    align-items: center;
+  }
+
+  .Sub input,
+  .Sub .bt5 {
+    width: 100%;
+  }
+}
